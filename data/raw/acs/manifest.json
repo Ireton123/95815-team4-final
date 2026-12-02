@@ -1,0 +1,36 @@
+{
+  "retrieved_utc": "2026-11-18T21:14:28.253636+00:00",
+  "dataset": "https://api.census.gov/data/2024/acs/acs1",
+  "results": [
+    {
+      "table": "B25064",
+      "rows": 861,
+      "columns": 9
+    },
+    {
+      "table": "B19013",
+      "rows": 861,
+      "columns": 9
+    },
+    {
+      "table": "B25119",
+      "rows": 861,
+      "columns": 17
+    },
+    {
+      "table": "B25071",
+      "rows": 861,
+      "columns": 9
+    },
+    {
+      "table": "B25070",
+      "rows": 861,
+      "columns": 49
+    },
+    {
+      "table": "B25072",
+      "rows": 861,
+      "columns": 121
+    }
+  ]
+}
