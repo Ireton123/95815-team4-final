@@ -1,0 +1,101 @@
+rent_rank,affordability_rank,rank_shift,fips,county_name,state_abbr,zori_mean_2024,median_renter_income,rent_to_renter_income_pct,affordable_at_30pct,less_affordable_than_median
+1,135,134,18177,Wayne County,IN,747.43,29822,30.08,False,False
+2,1,-1,29051,Cole County,MO,760.52,50578,18.04,True,False
+3,74,71,42021,Cambria County,PA,804.99,34092,28.33,True,False
+4,3,-1,39139,Richland County,OH,805.12,47485,20.35,True,False
+5,87,82,17183,Vermilion County,IL,833.99,34797,28.76,True,False
+6,297,291,40101,Muskogee County,OK,853.41,30483,33.6,False,False
+7,8,1,17199,Williamson County,IL,854.47,43135,23.77,True,False
+8,31,23,42013,Blair County,PA,858.86,39008,26.42,True,False
+9,2,-7,55073,Marathon County,WI,862.05,53173,19.45,True,False
+10,140,130,39155,Trumbull County,OH,863.58,34325,30.19,False,False
+11,48,37,13095,Dougherty County,GA,864.29,37983,27.31,True,False
+12,197,185,42085,Mercer County,PA,868.46,33036,31.55,False,False
+13,5,-8,24001,Allegany County,MD,872.82,45883,22.83,True,False
+14,9,-5,26017,Bay County,MI,891.8,44708,23.94,True,False
+15,220,205,54107,Wood County,WV,903.66,33888,32.0,False,False
+16,108,92,29021,Buchanan County,MO,909.2,36896,29.57,True,False
+17,253,236,22079,Rapides Parish,LA,909.25,33431,32.64,False,False
+18,205,187,26145,Saginaw County,MI,919.24,34826,31.67,False,False
+19,307,288,18035,Delaware County,IN,921.02,32752,33.75,False,False
+20,103,83,26049,Genesee County,MI,923.51,37680,29.41,True,False
+21,160,139,17115,Macon County,IL,924.1,35975,30.82,False,False
+22,269,247,01015,Calhoun County,AL,924.62,33607,33.02,False,False
+23,357,334,18167,Vigo County,IN,926.2,32046,34.68,False,False
+24,61,37,18163,Vanderburgh County,IN,928.87,40070,27.82,True,False
+25,77,52,22073,Ouachita Parish,LA,930.01,39338,28.37,True,False
+26,96,70,17161,Rock Island County,IL,933.42,38190,29.33,True,False
+27,75,48,42129,Westmoreland County,PA,940.45,39801,28.35,True,False
+28,208,180,45075,Orangeburg County,SC,948.31,35896,31.7,False,False
+29,24,-5,39119,Muskingum County,OH,960.57,44585,25.85,True,False
+30,65,35,29031,Cape Girardeau County,MO,962.36,41400,27.89,True,False
+31,421,390,22017,Caddo Parish,LA,962.8,31887,36.23,False,True
+32,612,580,54011,Cabell County,WV,966.25,26625,43.55,False,True
+33,249,216,18067,Howard County,IN,970.66,35774,32.56,False,False
+34,20,-14,21151,Madison County,KY,972.77,45683,25.55,True,False
+35,16,-19,17179,Tazewell County,IL,974.58,47085,24.84,True,False
+36,493,457,42081,Lycoming County,PA,974.91,30139,38.82,False,True
+37,121,84,42007,Beaver County,PA,974.97,39227,29.83,True,False
+38,13,-25,19163,Scott County,IA,976.7,47671,24.59,True,False
+39,336,297,42049,Erie County,PA,981.07,34366,34.26,False,False
+40,73,33,19013,Black Hawk County,IA,984.66,41789,28.28,True,False
+41,272,231,27027,Clay County,MN,987.98,35830,33.09,False,False
+42,14,-28,38035,Grand Forks County,ND,992.84,48291,24.67,True,False
+43,36,-7,40031,Comanche County,OK,1002.08,44942,26.76,True,False
+44,60,16,05131,Sebastian County,AR,1004.23,43330,27.81,True,False
+45,266,221,54033,Harrison County,WV,1007.19,36764,32.88,False,False
+46,99,53,01077,Lauderdale County,AL,1010.35,41316,29.35,True,False
+47,53,6,42037,Columbia County,PA,1010.39,43801,27.68,True,False
+48,125,77,19113,Linn County,IA,1010.66,40570,29.89,True,False
+49,106,57,37151,Randolph County,NC,1010.77,41071,29.53,True,False
+50,442,392,39099,Mahoning County,OH,1011.1,33028,36.74,False,True
+51,107,56,48183,Gregg County,TX,1012.45,41110,29.55,True,False
+52,23,-29,26025,Calhoun County,MI,1014.2,47333,25.71,True,False
+53,375,322,18095,Madison County,IN,1017.37,34714,35.17,False,True
+54,19,-35,19193,Woodbury County,IA,1018.93,48135,25.4,True,False
+55,124,69,39151,Stark County,OH,1021.32,41033,29.87,True,False
+56,119,63,54039,Kanawha County,WV,1022.6,41172,29.8,True,False
+57,155,98,26147,St. Clair County,MI,1022.91,40043,30.65,False,False
+58,95,37,40125,Pottawatomie County,OK,1023.37,41907,29.3,True,False
+59,169,110,01103,Morgan County,AL,1032.63,39889,31.07,False,False
+60,455,395,21059,Daviess County,KY,1036.48,33420,37.22,False,True
+61,152,91,39023,Clark County,OH,1037.01,40686,30.59,False,False
+62,113,51,17143,Peoria County,IL,1037.37,41950,29.67,True,False
+63,15,-48,55035,Eau Claire County,WI,1038.5,50386,24.73,True,False
+64,252,188,18091,LaPorte County,IN,1040.63,38273,32.63,False,False
+65,197,132,19061,Dubuque County,IA,1042.15,39635,31.55,False,False
+66,170,104,16005,Bannock County,ID,1044.64,40330,31.08,False,False
+67,40,-27,55009,Brown County,WI,1047.36,46867,26.82,True,False
+68,21,-47,38017,Cass County,ND,1056.11,49437,25.64,True,False
+69,218,149,36063,Niagara County,NY,1057.19,39677,31.97,False,False
+70,45,-25,18039,Elkhart County,IN,1059.39,46653,27.25,True,False
+71,6,-65,55039,Fond du Lac County,WI,1061.26,54645,23.31,True,False
+72,179,107,42107,Schuylkill County,PA,1063.55,40805,31.28,False,False
+73,34,-39,55111,Sauk County,WI,1065.64,48088,26.59,True,False
+74,42,-32,17119,Madison County,IL,1065.7,47445,26.95,True,False
+75,49,-26,48469,Victoria County,TX,1065.73,46651,27.41,True,False
+76,413,337,48375,Potter County,TX,1069.4,35652,35.99,False,True
+77,221,144,39095,Lucas County,OH,1070.36,40125,32.01,False,False
+78,521,443,36075,Oswego County,NY,1074.24,32235,39.99,False,True
+79,565,486,26121,Muskegon County,MI,1077.93,31213,41.44,False,True
+80,40,-40,38101,Ward County,ND,1079.73,48313,26.82,True,False
+81,43,-38,55105,Rock County,WI,1083.3,47904,27.14,True,False
+82,310,228,01069,Houston County,AL,1088.1,38533,33.89,False,False
+83,157,74,20173,Sedgwick County,KS,1089.16,42527,30.73,False,False
+84,343,259,22019,Calcasieu Parish,LA,1095.62,38253,34.37,False,False
+85,78,-7,20177,Shawnee County,KS,1097.38,46323,28.43,True,False
+86,26,-60,21047,Christian County,KY,1100.72,50467,26.17,True,False
+87,29,-58,29077,Greene County,MO,1109.11,50524,26.34,True,False
+88,131,43,29097,Jasper County,MO,1111.14,44382,30.04,False,False
+89,11,-78,55087,Outagamie County,WI,1113.87,54590,24.49,True,False
+90,279,189,47059,Greene County,TN,1114.92,40335,33.17,False,False
+91,27,-64,48099,Coryell County,TX,1116.24,51164,26.18,True,False
+92,306,214,48215,Hidalgo County,TX,1116.82,39746,33.72,False,False
+93,118,25,05119,Pulaski County,AR,1117.94,45030,29.79,True,False
+94,478,384,40119,Payne County,OK,1118.77,35201,38.14,False,True
+95,197,102,27145,Stearns County,MN,1122.31,42682,31.55,False,False
+96,443,347,28049,Hinds County,MS,1124.81,36733,36.75,False,True
+97,460,363,18043,Floyd County,IN,1125.78,36091,37.43,False,True
+98,197,99,18003,Allen County,IN,1126.68,42858,31.55,False,False
+99,7,-92,20015,Butler County,KS,1132.0,58207,23.34,True,False
+100,283,183,18141,St. Joseph County,IN,1133.13,40867,33.27,False,False

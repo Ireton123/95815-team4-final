@@ -1,0 +1,5 @@
+quadrant,counties,median_rent_to_income_pct,median_unemployment_pct,median_zori_2024
+"A: more affordable, lower unemployment",202,31.36,3.1,1472.16
+"B: more affordable, higher unemployment",169,31.5,4.3,1228.99
+"C: less affordable, lower unemployment",173,40.82,3.3,1667.04
+"D: less affordable, higher unemployment",195,41.23,4.4,1669.61

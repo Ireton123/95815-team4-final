@@ -1,0 +1,48 @@
+source,layer,check_name,severity,affected_rows,handling
+zillow,raw->staging,duplicate_county_month_key,critical,0,Stop: each county-month must appear once (also enforced by the primary key).
+zillow,raw->staging,missing_2024_month_columns,critical,0,Stop: the file must contain all twelve 2024 month columns.
+zillow,raw->staging,raw_table_empty,critical,0,Stop: no source rows were loaded.
+zillow,raw->staging,counties_incomplete_2024,recoverable,548,Excluded from the complete 2024 panel used for comparisons.
+zillow,raw->staging,exact_duplicate_rows,recoverable,0,Keep one copy of identical rows.
+zillow,raw->staging,invalid_or_nonpositive_rent,recoverable,0,Set to NULL and keep the original text in raw_value.
+zillow,raw->staging,missing_rent_values_2024,recoverable,5764,Keep as NULL; counties without 12 valid 2024 months are left out of the 2024 panel.
+zillow,raw->staging,missing_rent_values_all_months,recoverable,102080,Keep as NULL with rent_status = missing; no interpolation.
+zillow,raw->staging,rejected_invalid_or_conflicting_ids,recoverable,0,Exclude from clean tables; keep in staging.zillow_rejected with the reason.
+zillow,raw->staging,missing_metro_label,info,125,Keep: metro label is optional for county analysis.
+zillow,raw->staging,monthly_change_over_10pct_2024,info,0,Flag for review only; values are kept.
+zillow,raw->staging,monthly_change_over_10pct_all_years,info,12,Flag for review only; values are kept (a jump is not proof of an error).
+acs,raw->staging,b25070_categories_not_equal_total,critical,0,Stop: burden categories must add up to the published renter total.
+acs,raw->staging,derived_share_outside_0_100,critical,0,Stop: a percentage outside 0-100 means a formula or source error.
+acs,raw->staging,duplicate_fips_within_table,critical,0,Stop: each table must have one record per county.
+acs,raw->staging,invalid_fips,critical,0,Stop: every record needs a five-digit county FIPS join key.
+acs,raw->staging,tables_loaded_not_6,critical,0,Stop: all six ACS tables are required.
+acs,raw->staging,b25070_counties_without_detail,recoverable,5,Keep the county; burden shares stay NULL.
+acs,raw->staging,estimates_not_published,recoverable,6174,Keep as NULL (Census did not publish the cell for that county).
+acs,raw->staging,invalid_numeric_values,recoverable,0,Set to NULL; original text kept in estimate_raw.
+acs,raw->staging,missing_renter_income,recoverable,0,Keep NULL; such counties cannot get a rent-to-income ratio.
+acs,raw->staging,missing_under35_burden_detail,recoverable,211,Keep NULL where Census did not publish B25072 age detail.
+acs,raw->staging,special_negative_codes,recoverable,0,Convert documented Census special values to NULL; never treat them as dollars.
+acs,raw->staging,unreliable_median_rent_cv_over_015,recoverable,9,Keep and flag rent_reliable = false.
+acs,raw->staging,unreliable_renter_income_cv_over_015,recoverable,148,Keep and flag renter_income_reliable = false.
+acs,raw->staging,duplicate_header_names,info,6,"API repeats NAME; the first occurrence is used, raw keeps both."
+acs,raw->staging,puerto_rico_records_excluded,info,66,Excluded by project scope (50 states + DC); still preserved in raw JSONB.
+bls,raw->staging,duplicate_county_year,critical,0,Stop: never pick an arbitrary duplicate.
+bls,raw->staging,invalid_fips_or_laus_code,critical,0,Stop: FIPS must be five digits and match the LAUS series code.
+bls,raw->staging,invalid_metric_values,critical,0,"Stop on non-positive labor force, negative counts or a rate outside 0-100."
+bls,raw->staging,labor_force_not_employed_plus_unemployed,critical,0,Stop: labor force must equal employed + unemployed.
+bls,raw->staging,missing_required_values,critical,0,Stop: never impute required counts or identifiers.
+bls,raw->staging,rate_does_not_match_counts,critical,0,"Stop: published rate must equal unemployed / labor force, rounded half-up to 0.1."
+bls,raw->staging,unexpected_year,critical,0,Stop: every county row must be the 2024 annual average.
+bls,raw->staging,worksheet_layout_rows,recoverable,5,"Title, header, blank and footer rows stay in raw only."
+bls,raw->staging,county_code_with_leading_zero,info,1952,FIPS kept as text so leading zeros survive the join.
+bls,raw->staging,puerto_rico_municipios,info,78,Kept in staging; dropped at integration (outside the 50 states + DC scope).
+integration,staging->mart,implausible_rent_to_income_ratio,critical,0,Stop: a ratio outside 5-150% signals a unit error (e.g. monthly vs annual).
+integration,staging->mart,missing_key_measure_in_pool,critical,0,"Stop: every pool county needs rent, income and unemployment."
+integration,staging->mart,pool_is_empty,critical,0,Stop: the join produced no counties.
+integration,staging->mart,acs_counties_without_complete_zillow,recoverable,111,Excluded: no full year of Zillow asking rents to compare.
+integration,staging->mart,complete_zillow_and_acs_but_no_bls,recoverable,0,Excluded: no unemployment rate for the county.
+integration,staging->mart,connecticut_geography_mismatch,recoverable,17,"Excluded: ACS/BLS use 9 planning regions, Zillow the 8 former counties; no 1:1 FIPS match."
+integration,staging->mart,pool_counties_low_reliability_acs,recoverable,112,Kept in the pool but flagged (acs_estimates_reliable = false); excluded from the final shortlist.
+integration,staging->mart,zillow_complete_counties_without_acs,recoverable,113,"Excluded: ACS 1-year estimates are published only for areas with 65,000+ people."
+integration,staging->mart,county_name_differs_between_sources,info,2,"Joined on FIPS, not on names, so spelling differences do not matter."
+integration,staging->mart,puerto_rico_out_of_scope,info,78,Dropped at integration: the study covers the 50 states + DC.

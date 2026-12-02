@@ -1,0 +1,5 @@
+pair,spearman_rho
+rent_vs_ratio,0.483
+ratio_vs_unemployment,0.155
+rent_vs_unemployment,-0.086
+ratio_vs_acs_burden,0.62
